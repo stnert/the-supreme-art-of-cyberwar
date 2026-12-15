@@ -11,7 +11,7 @@ Example:
 
 # Governments (They are like Mephisto) : <img width="1000" height="1537" alt="image" src="https://github.com/user-attachments/assets/772f3f1d-6aa6-4e77-b5a2-1294b70e9533" />
 
-# Hackers (They are like Spider-Man): <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a72baf1c-3d2a-41d6-89c7-10308de7eef3" />
+# Ethical Hackers (They are like Spider-Man): <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a72baf1c-3d2a-41d6-89c7-10308de7eef3" />
 
 # Crackers (They are like Doctor Doom): <img width="1141" height="714" alt="image" src="https://github.com/user-attachments/assets/40953d2c-f492-4ed9-92ae-54bfbd6ab94d" />
 
