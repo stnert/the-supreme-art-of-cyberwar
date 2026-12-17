@@ -9,7 +9,9 @@ The internet is ruled by powerful entities such as **governments**, **_hackers_*
 
 Example: 
 
-# Governments (They are like Mephisto) : <img width="1000" height="1537" alt="image" src="https://github.com/user-attachments/assets/772f3f1d-6aa6-4e77-b5a2-1294b70e9533" />
+# Governments (They are like Mephisto) : <img width="1148" height="1783" alt="image" src="https://github.com/user-attachments/assets/cf3e45b8-68e1-45fb-8556-78e7d030723c" />
+
+" />
 
 # Ethical Hackers (They are like Spider-Man): <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a72baf1c-3d2a-41d6-89c7-10308de7eef3" />
 
